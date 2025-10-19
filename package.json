@@ -1,0 +1,19 @@
+{
+  "name": "axon-slack-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Axon Learning Slack Assistant - ready-to-deploy (Node.js + Express + Slack API + OpenAI)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "@slack/web-api": "^6.10.0",
+    "@slack/events-api": "^3.0.0",
+    "openai": "^4.30.0",
+    "dotenv": "^16.3.1"
+  }
+}
